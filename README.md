@@ -10,7 +10,7 @@
 - [CSV of 2027 and 2028](drug-patent-expirations-2027-2028.csv), with what each report says. The file of all years is on [the page of the list](https://newscience.ac/drug-patent-expirations)
 - [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 
-As of December 27, 2026, from the annual reports of 23 companies. The year is until when the maker says the medicine is protected in the United States: the patent on the medicine itself in most cases, or the regulator's protection or a date settled with makers of copies where that differs. Other patents can keep copies away for longer, and a court or a new settlement can move a date.
+As of December 28, 2026, from the annual reports of 23 companies. The year is until when the maker says the medicine is protected in the United States: the patent on the medicine itself in most cases, or the regulator's protection or a date settled with makers of copies where that differs. Other patents can keep copies away for longer, and a court or a new settlement can move a date.
 
 ## 2027: 17 medicines
 
