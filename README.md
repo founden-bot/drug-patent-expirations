@@ -1,36 +1,16 @@
-# Drug patent expirations 2027 to 2036: when each drug loses its protection
+# Drug patent expirations 2028 to 2037: when each drug loses its protection
 
-**17 medicines lose their protection in the United States in 2027, the best sold being Trulicity, Ibrance and Trelegy Ellipta. In 2028 it is 16, with Keytruda, Eliquis and Opdivo.** Every year is the one the maker gives in its own annual report. We worked out nothing from patent registers.
+**16 medicines lose their protection in the United States in 2028, the best sold being Keytruda, Eliquis and Opdivo. In 2029 it is 17, with Darzalex, Cosentyx and Shingrix.** Every year is the one the maker gives in its own annual report. We worked out nothing from patent registers.
 
 - [Search the list, with sales, settlements and dates for Europe and Japan](https://newscience.ac/drug-patent-expirations)
-- One year on one page: [2027](https://github.com/founden-bot/drug-patent-expirations/releases/tag/2027), [2028](https://github.com/founden-bot/drug-patent-expirations/releases/tag/2028), [2029](https://github.com/founden-bot/drug-patent-expirations/releases/tag/2029), [2030](https://github.com/founden-bot/drug-patent-expirations/releases/tag/2030)
+- One year on one page: [2028](https://github.com/founden-bot/drug-patent-expirations/releases/tag/2028), [2029](https://github.com/founden-bot/drug-patent-expirations/releases/tag/2029), [2030](https://github.com/founden-bot/drug-patent-expirations/releases/tag/2030)
 - [Which companies depend on them most, and how fast sales fall when copies come](https://newscience.ac/blog/drug-patents-ending-2027-2028)
 - [Who bought whom in 2026, for how much](https://newscience.ac/biotech-acquisitions-2026)
 - [Biotechs that say they are looking for a partner](https://newscience.ac/biotechs-seeking-partners)
-- [CSV of 2027 and 2028](drug-patent-expirations-2027-2028.csv), with what each report says. The file of all years is on [the page of the list](https://newscience.ac/drug-patent-expirations)
+- [CSV of 2028 and 2029](drug-patent-expirations-2028-2029.csv), with what each report says. The file of all years is on [the page of the list](https://newscience.ac/drug-patent-expirations)
 - [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 
-As of December 28, 2026, from the annual reports of 23 companies. The year is until when the maker says the medicine is protected in the United States: the patent on the medicine itself in most cases, or the regulator's protection or a date settled with makers of copies where that differs. Other patents can keep copies away for longer, and a court or a new settlement can move a date.
-
-## 2027: 17 medicines
-
-- **Trulicity** (dulaglutide), for type 2 diabetes. Eli Lilly, sales of $4.3 billion in 2025. [Source](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm)
-- **Ibrance** (palbociclib), for breast cancer. Pfizer, sales of $4.1 billion in 2025. [Source](https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm)
-- **Trelegy Ellipta** (fluticasone furoate, umeclidinium and vilanterol), for COPD and asthma. GSK, sales of £3.0 billion in 2025. Other patents end between 2027 and 2031. [Source](https://www.gsk.com/media/3rxjw5di/investor-information-2025.pdf)
-- **Lynparza** (olaparib), for ovarian, breast, prostate and pancreatic cancer. AstraZeneca and Merck, sales of $3.3 billion in 2025, as AstraZeneca counts them. [Source](https://www.astrazeneca.com/content/dam/az/Investor_Relations/annual-report-2025/pdf/AstraZeneca_Patent_Expiries_of_Key_Marketed_Products_2025.pdf)
-- **Xtandi** (enzalutamide), for prostate cancer. Pfizer, sales of $2.2 billion (Pfizer's share) in 2025. [Source](https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm)
-- **Bexsero** (meningitis B vaccine), for preventing meningitis B. GSK, sales of £1.1 billion in 2025. [Source](https://www.gsk.com/media/3rxjw5di/investor-information-2025.pdf)
-- **Bravecto** (fluralaner), for fleas and ticks in pets. Merck, sales of $1.1 billion in 2025. [Source](https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm)
-- **Anoro Ellipta** (umeclidinium and vilanterol), for COPD. GSK, sales of £542 million in 2025. Other patents end between 2027 and 2031. [Source](https://www.gsk.com/media/3rxjw5di/investor-information-2025.pdf)
-- **Alprolix** (coagulation factor IX fusion protein), for hemophilia B. Sanofi, sales of €603 million in 2025. United States: December 2027, for a patent on its use. [Source](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf)
-- **Iclusig** (ponatinib), for leukemia. Takeda, sales of 75.0 billion yen in the year to March 2026. United States: January 2027. [Source](https://assets-dam.takeda.com/image/upload/v1781693344/Global/Investor/form20-f/E_FY2025_Form_20-F.pdf)
-- **Adynovate** (rurioctocog alfa pegol), for hemophilia A. Takeda, sales of 56.7 billion yen in the year to March 2026. United States: November 2027, when the regulator's protection ends. [Source](https://assets-dam.takeda.com/image/upload/v1781693344/Global/Investor/form20-f/E_FY2025_Form_20-F.pdf)
-- **Tecartus** (brexucabtagene autoleucel), for lymphoma and leukemia (a cell therapy). Gilead Sciences, sales of $344 million in 2025. [Source](https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm)
-- **Unituxin** (dinutuximab), for neuroblastoma, a cancer of children. United Therapeutics, sales of $227 million in 2025. United States: March 2027, when the regulator's protection ends. [Source](https://www.sec.gov/Archives/edgar/data/1082554/000108255426000006/uthr-20251231.htm)
-- **Symdeko** (tezacaftor and ivacaftor), for cystic fibrosis. Vertex Pharmaceuticals. [Source](https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm)
-- **Spinraza** (nusinersen), for spinal muscular atrophy. Biogen. Later patents on the substance and its use end from 2030 to 2036. [Source](https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm)
-- **Vivitrol** (naltrexone), for alcohol and opioid addiction. Alkermes. United States: January 15, 2027, when Teva may sell a copy after a settlement (the patent: 2029). [Source](https://www.sec.gov/Archives/edgar/data/1520262/000119312526068925/alks-20251231.htm)
-- **Mekinist** (trametinib), for melanoma, lung and thyroid cancer with a BRAF change. Novartis. Other patents end in 2032. A maker of copies is challenging them. [Source](https://www.novartis.com/sites/novartis_com/files/novartis-20-f-2025.pdf)
+As of January 1, 2027, from the annual reports of 23 companies. The year is until when the maker says the medicine is protected in the United States: the patent on the medicine itself in most cases, or the regulator's protection or a date settled with makers of copies where that differs. Other patents can keep copies away for longer, and a court or a new settlement can move a date.
 
 ## 2028: 16 medicines
 
@@ -209,5 +189,15 @@ As of December 28, 2026, from the annual reports of 23 companies. The year is un
 - **Hympavzi** (marstacimab), for hemophilia. Pfizer. United States: 2036, or 2038 if an extension it asked for is granted. [Source](https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm)
 - **Ebglyss** (lebrikizumab), for eczema. Eli Lilly. United States: 2036, when the regulator's protection ends (the patent on the substance: 2026). [Source](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm)
 - **Kisunla** (donanemab), for Alzheimer's disease. Eli Lilly. [Source](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm)
+
+## 2037: 7 medicines
+
+- **Trikafta** (elexacaftor, tezacaftor and ivacaftor), for cystic fibrosis. Vertex Pharmaceuticals, sales of $10.3 billion in 2025. [Source](https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm)
+- **Rinvoq** (upadacitinib), for arthritis, eczema and bowel disease. AbbVie, sales of $8.3 billion in 2025. United States: April 2037. The patent on the substance ends in 2033. After settlements AbbVie expects no copy of the tablets before April 2037, if six months for studies in children are granted. [Source](https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm)
+- **ALTUVIIIO** (efanesoctocog alfa), for hemophilia A. Sanofi, sales of €1.2 billion in 2025. United States: February 2037, with an extension asked for. [Source](https://www.sanofi.com/assets/dotcom/content-app/publications/annual-report-on-form-20-f/2025-01-01-form-20-f-2025-en.pdf)
+- **Krazati** (adagrasib), for lung and bowel cancer. Bristol Myers Squibb, sales of $205 million in 2025. [Source](https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm)
+- **Jaypirca** (pirtobrutinib), for blood cancers. Eli Lilly. [Source](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm)
+- **Omvoh** (mirikizumab), for ulcerative colitis and Crohn's disease. Eli Lilly. [Source](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm)
+- **Yeztugo and Sunlenca** (lenacapavir), for HIV and preventing it. Gilead Sciences. [Source](https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm)
 
 Made by [NewScience](https://newscience.ac), a small company that keeps free lists on drug trials and FDA decisions. A mistake? Open an issue here with the page that shows it, and we correct it the same day. Text and table: CC BY 4.0. This is neither legal nor investment advice.
